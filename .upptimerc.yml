@@ -29,6 +29,8 @@ commitMessages:
 
 status-website:
   cname: status.boilerexams.com
+  # GitHub API reads go through a caching worker (worker/), so Purdue's shared IP doesn't hit the anonymous rate limit
+  apiBaseUrl: https://status-api.boilerexams.com
   theme: light
   logoUrl: https://boilerexams.com/boilerexams-logo.png
   logoHref: https://boilerexams.com
