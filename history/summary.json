@@ -28,21 +28,22 @@
     "url": "https://api.boilerexams.com/v3/",
     "icon": "https://icons.duckduckgo.com/ip3/api.boilerexams.com.ico",
     "slug": "boilerexams-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.97%",
     "uptimeYear": "99.96%",
-    "time": 402,
-    "timeDay": 275,
-    "timeWeek": 271,
-    "timeMonth": 265,
-    "timeYear": 402,
+    "time": 398,
+    "timeDay": 241,
+    "timeWeek": 260,
+    "timeMonth": 262,
+    "timeYear": 398,
     "dailyMinutesDown": {
       "2026-10-26": 10,
       "2026-10-27": 0,
-      "2026-11-21": 15
+      "2026-11-21": 15,
+      "2026-12-04": 0
     }
   },
   {
