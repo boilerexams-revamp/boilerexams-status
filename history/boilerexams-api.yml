@@ -1,7 +1,7 @@
 url: https://api.boilerexams.com/v3/
-status: down
-code: 502
-responseTime: 173
-lastUpdated: 2026-12-04T01:27:33.961Z
+status: up
+code: 200
+responseTime: 287
+lastUpdated: 2026-12-04T01:29:21.260Z
 startTime: 2026-10-25T20:36:31.493Z
 generator: Upptime <https://github.com/upptime/upptime>
