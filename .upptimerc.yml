@@ -20,6 +20,10 @@ sites:
   - name: Staff sign-in
     url: https://login.boilerexams.com/-/health/live/
     maxResponseTime: 5000
+  - name: Sentry
+    url: https://sentry.boilerexams.com/_health/?full=1
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: '"problems":[]'
 
 # Commit as our GitHub App, not Upptime's public upptime-bot account: GitHub runs a schedule as whoever last
 # changed its workflow, and upptime-bot has no access here, so its edits silently stopped the schedules
