@@ -51,17 +51,17 @@
     "url": "https://boilerclasses.com/",
     "icon": "https://icons.duckduckgo.com/ip3/boilerclasses.com.ico",
     "slug": "boiler-classes",
-    "status": "degraded",
-    "uptime": "99.94%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.94%",
-    "time": 3162,
-    "timeDay": 3019,
-    "timeWeek": 4295,
-    "timeMonth": 3706,
-    "timeYear": 3162,
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.93%",
+    "time": 3129,
+    "timeDay": 2513,
+    "timeWeek": 4041,
+    "timeMonth": 3647,
+    "timeYear": 3129,
     "dailyMinutesDown": {
       "2026-10-26": 9,
       "2026-11-01": 0,
@@ -73,7 +73,7 @@
       "2026-11-22": 4,
       "2026-11-26": 3,
       "2026-12-03": 3,
-      "2026-12-08": 0
+      "2026-12-08": 5
     }
   },
   {
