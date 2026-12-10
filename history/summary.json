@@ -13,7 +13,7 @@
     "time": 542,
     "timeDay": 258,
     "timeWeek": 240,
-    "timeMonth": 234,
+    "timeMonth": 230,
     "timeYear": 542,
     "dailyMinutesDown": {
       "2026-10-26": 10,
@@ -51,17 +51,17 @@
     "url": "https://boilerclasses.com/",
     "icon": "https://icons.duckduckgo.com/ip3/boilerclasses.com.ico",
     "slug": "boiler-classes",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.92%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.93%",
-    "time": 3064,
-    "timeDay": 453,
-    "timeWeek": 3820,
-    "timeMonth": 3550,
-    "timeYear": 3064,
+    "time": 3740,
+    "timeDay": 30152,
+    "timeWeek": 5176,
+    "timeMonth": 4592,
+    "timeYear": 3740,
     "dailyMinutesDown": {
       "2026-10-26": 9,
       "2026-11-01": 0,
@@ -73,7 +73,8 @@
       "2026-11-22": 4,
       "2026-11-26": 3,
       "2026-12-03": 3,
-      "2026-12-08": 5
+      "2026-12-08": 5,
+      "2026-12-10": 0
     }
   },
   {
