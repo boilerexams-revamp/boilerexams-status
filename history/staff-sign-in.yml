@@ -1,7 +1,7 @@
 url: https://login.boilerexams.com/-/health/live/
-status: down
-code: 530
-responseTime: 39
-lastUpdated: 2026-12-16T07:30:56.568Z
+status: up
+code: 200
+responseTime: 875
+lastUpdated: 2026-12-16T07:31:34.940Z
 startTime: 2026-10-25T20:36:32.579Z
 generator: Upptime <https://github.com/upptime/upptime>
